@@ -1,0 +1,74 @@
+############################
+# Maven
+############################
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+
+############################
+# Gradle
+############################
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+############################
+# IntelliJ IDEA
+############################
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+############################
+# Logs
+############################
+*.log
+logs/
+
+############################
+# OS generated files
+############################
+.DS_Store
+Thumbs.db
+
+############################
+# Environment files
+############################
+.env
+.env.*
+
+############################
+# Temporary files
+############################
+*.tmp
+*.temp
+*.swp
+
+############################
+# Java
+############################
+*.class
+
+############################
+# Spring Boot
+############################
+spring.log
+
+############################
+# Test reports
+############################
+test-output/
+surefire-reports/
+
+############################
+# Mac system files
+############################
+.AppleDouble
+.LSOverride
+
